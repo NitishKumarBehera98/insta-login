@@ -1,6 +1,6 @@
 # Instagram Login Page (React)
 
-This project is a UI implementation of the Instagram login page built using **React** and **Vite** as part of the **Creuto Placement Drive 2026**.
+This project is a UI implementation of the Instagram login page built using **React** and **Vite**.
 
 ## 🚀 Features
 - Instagram-style login UI
